@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Legenda — салон красоты, где естественность встречается с мастерством.">
+  <title>Legenda — салон красоты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Legenda — на главную">LEGENDA<span>beauty studio</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#works">Наши работы</a>
+      <a href="#reviews">Отзывы</a>
+      <a class="nav-cta" href="#booking">Записаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="home-view">
+      <section class="hero" id="home">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Салон красоты в центре города</p>
+          <h1>Красота в вашем <em>ритме</em></h1>
+          <p class="hero-copy">Пространство заботы, спокойствия и профессионального ухода. Подчёркиваем вашу индивидуальность — бережно и без лишнего.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#services">Выбрать услугу <span>↗</span></a>
+            <a class="text-link" href="#works">Посмотреть работы <span>→</span></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85" alt="Светлый интерьер салона красоты">
+          <div class="hero-note">
+            <span class="note-number">8+</span>
+            <span>лет создаём<br>красивые образы</span>
+          </div>
+        </div>
+        <span class="hero-script" aria-hidden="true">your beauty</span>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Меню салона</p>
+            <h2>Всё для вашей красоты</h2>
+          </div>
+          <p>Выберите услугу, чтобы познакомиться с мастерами направления.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </section>
+
+      <section class="works section" id="works">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Портфолио</p>
+            <h2>Наши работы</h2>
+          </div>
+          <p>Результаты, которыми мы гордимся. Никакой ретуши — только работа наших мастеров.</p>
+        </div>
+        <div class="filter-list reveal" id="work-filters" aria-label="Фильтр работ"></div>
+        <div class="works-grid" id="works-grid"></div>
+      </section>
+
+      <section class="reviews section" id="reviews">
+        <div class="reviews-intro reveal">
+          <p class="eyebrow">Говорят гости</p>
+          <h2>Ваши тёплые слова</h2>
+          <p>Самая важная оценка нашей работы — ваше желание возвращаться.</p>
+          <div class="rating"><strong>4.9</strong><span>★★★★★</span><small>на основе 187 отзывов</small></div>
+        </div>
+        <div class="reviews-list">
+          <article class="review-card reveal">
+            <div class="quote">“</div>
+            <p>Наконец нашла своего мастера. Анна услышала меня с полуслова, цвет получился живым и очень естественным. А атмосфера — отдельная любовь.</p>
+            <footer><span class="avatar">АК</span><div><strong>Алина К.</strong><small>Окрашивание · 2 недели назад</small></div></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="quote">“</div>
+            <p>Очень аккуратный маникюр и идеальная форма. Покрытие держалось почти месяц. Спасибо Марии за деликатность и приятную беседу.</p>
+            <footer><span class="avatar">ЕС</span><div><strong>Елена С.</strong><small>Маникюр · месяц назад</small></div></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="quote">“</div>
+            <p>После массажа будто заново родилась. Александр — внимательный специалист, сразу понял, где зажимы. Обязательно приду ещё.</p>
+            <footer><span class="avatar">ОВ</span><div><strong>Ольга В.</strong><small>Массаж · 5 дней назад</small></div></footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking section" id="booking">
+        <div class="booking-image reveal">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85" alt="Рабочее место мастера в салоне">
+        </div>
+        <div class="booking-content reveal">
+          <p class="eyebrow">До встречи в Legenda</p>
+          <h2>Время для себя</h2>
+          <p>Оставьте номер телефона — администратор свяжется с вами, поможет выбрать мастера и удобное время.</p>
+          <form class="booking-form" id="booking-form">
+            <label><span>Ваше имя</span><input name="name" type="text" placeholder="Анна" required></label>
+            <label><span>Номер телефона</span><input name="phone" type="tel" placeholder="+38 (___) ___-__-__" required></label>
+            <button class="button button-light" type="submit">Записаться <span>↗</span></button>
+          </form>
+          <p class="form-success" id="form-success" role="status">Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="masters-view" id="masters-view" aria-live="polite">
+      <button class="back-link" id="masters-back" type="button"><span>←</span> Все услуги</button>
+      <header class="masters-header">
+        <p class="eyebrow">Команда Legenda</p>
+        <h1 id="masters-title">Наши мастера</h1>
+        <p id="masters-description"></p>
+      </header>
+      <div class="masters-grid" id="masters-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo logo-light" href="#home">LEGENDA<span>beauty studio</span></a>
+    <div><p>ул. Романтиков, 25</p><p>Ежедневно, 09:00–21:00</p></div>
+    <div>
+      <a href="tel:+380688615484">068 861 5484</a>
+      <a href="https://www.instagram.com/legenda_salon_odessa?igsh=aHRjcHM5eWczMGV3&amp;igsi=aHRjcHM5eWczMGV3" target="_blank" rel="noopener noreferrer">@legenda_salon_odessa</a>
+    </div>
+    <p class="copyright">© 2026 Legenda</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр работы">
+    <button type="button" aria-label="Закрыть">×</button>
+    <img alt="">
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
