@@ -16,6 +16,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 96px;
 }
 
 body {
@@ -54,7 +55,7 @@ img {
 }
 
 .site-header {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   z-index: 20;
@@ -63,6 +64,10 @@ img {
   justify-content: space-between;
   width: 100%;
   padding: 24px clamp(24px, 5vw, 80px);
+  border-bottom: 1px solid rgba(32, 33, 29, 0.08);
+  background: rgba(244, 241, 234, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .logo {
@@ -746,10 +751,6 @@ body.show-masters .masters-view {
   display: block;
 }
 
-body.show-masters .site-header {
-  position: absolute;
-}
-
 .back-link {
   display: flex;
   align-items: center;
@@ -1032,7 +1033,6 @@ body.show-masters .site-header {
 
 @media (max-width: 720px) {
   .site-header {
-    position: absolute;
     padding: 20px 22px;
   }
 
