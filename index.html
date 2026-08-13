@@ -103,10 +103,12 @@
         <div class="booking-content reveal">
           <p class="eyebrow">До встречи в Legenda</p>
           <h2>Время для себя</h2>
-          <p>Оставьте номер телефона — администратор свяжется с вами, поможет выбрать мастера и удобное время.</p>
+          <p>Выберите услугу и мастера, оставьте номер телефона — администратор свяжется с вами и предложит удобное время.</p>
           <form class="booking-form" id="booking-form">
             <label><span>Ваше имя</span><input name="name" type="text" placeholder="Анна" required></label>
             <label><span>Номер телефона</span><input name="phone" type="tel" placeholder="+38 (___) ___-__-__" required></label>
+            <label><span>Услуга</span><select name="service" id="booking-service" required></select></label>
+            <label><span>Мастер</span><select name="master" id="booking-master" required></select></label>
             <button class="button button-light" type="submit">Записаться <span>↗</span></button>
           </form>
           <p class="form-success" id="form-success" role="status">Спасибо! Мы свяжемся с вами в ближайшее время.</p>
