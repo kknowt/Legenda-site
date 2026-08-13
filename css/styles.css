@@ -1034,6 +1034,8 @@ body.show-masters .masters-view {
 @media (max-width: 720px) {
   .site-header {
     padding: 20px 22px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
 
   .menu-toggle {
